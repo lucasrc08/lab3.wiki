@@ -2,6 +2,7 @@
 
 Los usuarios invitados que ingresen a la Intranet Madrid deben tener restringido el acceso a la página web por HTTPs (puerto 443) y acceder por HTTP (puerto 80). Finalmente, los usuarios de la empresa en la Intranet Madrid sólo deben acceder al servidor Web por el puerto 443. ¿Qué servicio de red se debe configurar?
 * Mediante access lists configuradas de la siguiente manera
+![image](https://github.com/user-attachments/assets/34c27815-6495-467d-876f-ecc3cb2464c0)
 ![image](https://github.com/user-attachments/assets/be831f53-ea50-47b8-b601-c3efcc26115a)
  
 
