@@ -9,7 +9,8 @@ Los usuarios invitados que ingresen a la Intranet Madrid deben tener restringido
 Las intranets Bogotá y Madrid se interconectan de forma segura a través de INTERNET implementada completamente en IPv4. ¿Qué servicio(s) de migración se debe(n) implementar para permitir el acceso al servidor Web instalado en el DMZ configurado completamente en IPv6? ¿Qué servicios se deben configurar para tener una comunicación segura entre las Intranets?
 
 Se requiere implementar tunelling para interconectar de forma seguro el accesso a direcciones IPV6
-
+![image](https://github.com/user-attachments/assets/134a8d62-7e7f-4854-9c18-3a5961dea820)
+![image](https://github.com/user-attachments/assets/c39d02c8-fa9c-4ef1-b3ac-9d1b0c25cdbf)
 
 
 Si requiere algún servicio adicional para el funcionamiento correcto de la red empresarial, presente y 
