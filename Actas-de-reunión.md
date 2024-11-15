@@ -66,7 +66,7 @@
 ***
 
 # Acta de Reunion de Cierre
-**Fecha:** 14 de septiembre de 2024
+**Fecha:** 14 de noviembre de 2024
 **Hora:** 10PM
 **Lugar:** Sala de Reuniones / Teams
 
