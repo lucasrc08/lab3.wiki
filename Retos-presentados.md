@@ -1,1 +1,3 @@
-.
+### Desafíos en la Implementación de un Sistema de Monitoreo Remoto de Activos con Sockets en una Red Segmentada
+
+Durante el desarrollo del proyecto, el equipo encontró dificultades en la implementación de la solución de seguimiento remoto de activos mediante sockets para el monitoreo en tiempo real de temperatura y velocidad de reloj en los PCs. La configuración requería que “Tracker App” en el PC de la Intranet Bogotá enviara datos cada segundo al servidor en el DMZ, que posteriormente reenviaría la información a la aplicación “Tracker Dashboard” en la Intranet de Madrid. La complejidad técnica de este flujo, especialmente en la configuración y sincronización de los sockets para mantener la comunicación continua entre los segmentos de red separados (DMZ e Intranets), presentó un reto significativo que el equipo no logró resolver completamente en esta ocasión.
