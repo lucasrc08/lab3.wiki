@@ -1,6 +1,6 @@
 # Acta de Reunión Inicial
-**Fecha:** 20 de septiembre de 2024 
-**Hora:** 8:45 PM - 9:30 PM  
+**Fecha:** 3 de noviembre de 2024 
+**Hora:** 5:45 PM - 6:30 PM  
 **Lugar:** Sala de Reuniones / Teams
 
 **Asistentes:**
@@ -14,57 +14,49 @@
 
 **Desarrollo de la Reunión:**
 - Se discutió la introducción del proyecto y se asignaron tareas a los miembros del equipo.
-- **Lucas Reales** se encargara de la realizacion del laboratorio en Cisco Packet Tracer
+- **Lucas Reales** evaluara las investigaciones y decisiones sobre el avance del laboratorio
 - **Felipe Cepeda** coordinara las investigaciones del proyecto (topologias, configuraciones y soluciones)
-- **Juan Peña**  coordinara todo lo pertienente con Github
+- **Juan Peña**  se encargara de la realizacion del laboratorio en Cisco Packet Tracer
 
 **Conclusiónes de la Reunion:**
 - Completar todas las investigaciones previas a la proxima reunion programada 
-- Próxima reunión programada para el 17 de agosto de 2024.
+- Próxima reunión programada para el 8 de noviembre de 2024.
 
 ***
 
 # Acta de Reunion de Seguimiento
-**Fecha:** 22 de septiembre de 2024
-**Hora:** 2:00 PM - 4:00 PM  
+**Fecha:** 8 de noviembre
+**Hora:** 12:00 PM - 12:10 PM  
 **Lugar:** Sala de Reuniones / Teams
 
 **Asistentes:**
 - Lucas Reales
 - Felipe Cepeda
 - Juan Peña
+- Juan Manuel Aranda King
 
 **Orden del Día:**
-1. Revisión del progreso desde la última reunión
+1. Revisión de avances del profesor
 2. Actualización de tareas y asignación de nuevas tareas
-3. Discusión sobre desafíos y problemas encontrados
-4. Planificación de la próxima reunión
+3. Planificación de la próxima reunión
 
-## 1. Revisión del Progreso
+## 1. Revisión de Avances del profesor
 
-- **Lucas Reales** presentó el estado actual de la topologia de red en Cisco Packet Tracer.
-- **Felipe Cepeda** expuso sobre posibles soluciones para la configuracion de los dispostivos en Cisco Packet Tracer
-- **Juan Peña** reportó sobre el avance en la documentación del proyecto y los detalles del informe.
+- No se presento avances sobre Cisco o alguna duda respecto al laboratorio
 
 ## 2. Actualización de Tareas
 
 - **Felipe Cepeda**: Configuración de los dispositivos de red y preparar una demostración para la próxima reunión.
 - **Lucas Reales**: Coordinar el subneteo y una buena asignacion de IP para cada dispistivo
-- **Juan Peña**: Completar la secciones del informe y agregar mejoras visuales.
+- **Juan Peña**: Realizar el montaje de la topologia
 
-## 3. Desafíos y Problemas Encontrados
+## 3. Planificacion de la proxima reunion
 
-- **Problema con la Conectividad:** Se identificó un problema en la configuracion del LAP y su posterior creacion y configracion de VLANS. **Felipe Cepeda** investigará la causa y propondrá una solución.
-- **Documentación Incompleta:** Se observó que la documentación del informe necesita más detalles sobre la configuracion de cada dispositivo. **Juan Peña** trabajará en ello.
-
-## 4. Planificación de la Próxima Reunión
-
-- **Fecha:** 29 de septiembre de 2024
-- **Hora:** 7:00 PM
+- **Fecha:** 14 de noviembre de 2024
+- **Hora:** 10:00 PM
 - **Lugar:** Sala de Reuniones / Teams
 
 **Temas a Tratar en la Próxima Reunión:**
-- Revisión de las soluciones propuestas para los problemas técnicos.
 - Presentación de la versión final del informe.
 - Preparación para la presentación final del proyecto.
 
@@ -74,8 +66,8 @@
 ***
 
 # Acta de Reunion de Cierre
-**Fecha:** 29 de septiembre de 2024
-**Hora:** 7:00 PM - 8:30 PM  
+**Fecha:** 14 de septiembre de 2024
+**Hora:** 10PM
 **Lugar:** Sala de Reuniones / Teams
 
 **Asistentes:**
@@ -90,8 +82,8 @@
 
 ## 1. Revisión de los Objetivos del Proyecto
 
-- **Objetivo Principal:** Construir y configurar una Red SOHO y verificar su conectividad
-- **Estado Actual:** El laboratorio ha cumplido con los objetivos establecidos. La Red SOHO ha sido implementada y simulada de forma exitosa
+- **Objetivo Principal:** Construir una red con conectividad IPV4 e IPV6
+- **Estado Actual:** El laboratorio ha cumplido con los objetivos establecidos. La Red ha sido implementada y simulada de forma exitosa
 
 ## 2. Evaluación de Resultados y Entregables
 
